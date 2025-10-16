@@ -54,5 +54,5 @@ execSync(`git remote add origin ${remoteUrl}`, { stdio: "inherit" });
 }
 
 // ✅ Call the function with a repo name
-createRepo("ds_proj1");
+createRepo("ds_proj1_${Date.now()}");
 
